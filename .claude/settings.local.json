@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(export:*)",
+      "Bash(nano:*)",
+      "Bash(source:*)",
+      "Bash(ls:*)",
+      "Bash(git:*)"
+    ]
+  }
+}

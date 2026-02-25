@@ -1,0 +1,50 @@
+/* style.css: 五子棋游戏样式 */
+
+body {
+    display: flex; /* 使用 Flexbox 布局 */
+    flex-direction: column; /* 垂直方向排列 */
+    align-items: center; /* 水平居中 */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+
+#game-board {
+    display: grid; /* 使用 Grid 布局创建棋盘 */
+    grid-template-columns: repeat(15, 30px); /* 15 列，每列 30px */
+    grid-template-rows: repeat(15, 30px); /* 15 行，每行 30px */
+    border: 1px solid #000; /* 棋盘边框 */
+    background-color: #deb887; /* 棋盘背景色 */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.cell {
+    width: 30px; /* 单元格宽度 */
+    height: 30px; /* 单元格高度 */
+    border: 1px solid #888; /* 单元格边框 */
+    box-sizing: border-box; /* 边框包含在尺寸内 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stone {
+    width: 28px; /* 棋子宽度 */
+    height: 28px; /* 棋子高度 */
+    border-radius: 50%; /* 圆形棋子 */
+    position: relative;
+}
+
+.black {
+    background-color: #000; /* 黑色棋子 */
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.white {
+    background-color: #fff; /* 白色棋子 */
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
